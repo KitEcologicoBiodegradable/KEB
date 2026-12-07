@@ -89,6 +89,16 @@ const semillas = [
     germinacion: "Entre 3 y 7 días.",
     cuidados: "Deja espacio entre plantas para que las raíces puedan desarrollarse."
 },
+    {
+    nombre: "Cilantro",
+    imagen: "imagenes/cilantro.jpg",
+    descripcion: "Planta aromática de hojas verdes utilizada en la cocina.",
+    plantacion: "Coloca las semillas a poca profundidad y cúbrelas ligeramente.",
+    sol: "Necesita buena iluminación y algunas horas de sol.",
+    riego: "Riego regular, manteniendo la humedad del sustrato.",
+    germinacion: "Entre 7 y 14 días.",
+    cuidados: "Evita el encharcamiento y procura mantener una temperatura moderada."
+},
 
 {
     nombre: "Lavanda",
