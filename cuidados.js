@@ -67,27 +67,6 @@ const semillas = [
     cuidados: "Necesita temperaturas cálidas y protección contra el frío."
 },
 
-{
-    nombre: "Lavanda",
-    imagen: "imagenes/lavanda.jpg",
-    descripcion: "Planta aromática conocida por sus flores.",
-    plantacion: "Coloca las semillas sobre el sustrato y cúbrelas ligeramente.",
-    sol: "Necesita abundante sol directo.",
-    riego: "Riego moderado, evitando el exceso de humedad.",
-    germinacion: "Entre 14 y 28 días o más.",
-    cuidados: "Utiliza sustrato con buen drenaje."
-},
-
-{
-    nombre: "Albahaca",
-    imagen: "imagenes/albahaca.jpg",
-    descripcion: "Hierba aromática utilizada en diferentes alimentos.",
-    plantacion: "Coloca las semillas a 0.5 cm de profundidad.",
-    sol: "Entre 4 y 6 horas de sol.",
-    riego: "Riega regularmente sin saturar la tierra.",
-    germinacion: "Entre 5 y 10 días.",
-    cuidados: "Retira las puntas cuando esté desarrollada para favorecer nuevas ramas."
-},
 
 {
     nombre: "Zanahoria",
@@ -109,8 +88,70 @@ const semillas = [
     riego: "Riega regularmente para evitar que la tierra se seque.",
     germinacion: "Entre 3 y 7 días.",
     cuidados: "Deja espacio entre plantas para que las raíces puedan desarrollarse."
-}
+},
 
+{
+    nombre: "Lavanda",
+    imagen: "imagenes/lavanda.jpg",
+    descripcion: "Planta aromática conocida por sus flores.",
+    plantacion: "Coloca las semillas sobre el sustrato y cúbrelas ligeramente.",
+    sol: "Necesita abundante sol directo.",
+    riego: "Riego moderado, evitando el exceso de humedad.",
+    germinacion: "Entre 14 y 28 días o más.",
+    cuidados: "Utiliza sustrato con buen drenaje."
+},
+
+{
+    nombre: "Albahaca",
+    imagen: "imagenes/albahaca.jpg",
+    descripcion: "Hierba aromática utilizada en diferentes alimentos.",
+    plantacion: "Coloca las semillas a 0.5 cm de profundidad.",
+    sol: "Entre 4 y 6 horas de sol.",
+    riego: "Riega regularmente sin saturar la tierra.",
+    germinacion: "Entre 5 y 10 días.",
+    cuidados: "Retira las puntas cuando esté desarrollada para favorecer nuevas ramas."
+},
+    {
+    nombre: "Caléndula",
+    imagen: "imagenes/calendula.jpg",
+    descripcion: "Planta ornamental que produce flores de tonos amarillos y anaranjados.",
+    plantacion: "Coloca las semillas a poca profundidad y cúbrelas ligeramente con sustrato.",
+    sol: "Necesita buena iluminación y varias horas de sol.",
+    riego: "Riego moderado, manteniendo el sustrato ligeramente húmedo.",
+    germinacion: "Entre 7 y 14 días.",
+    cuidados: "Retira las flores marchitas y evita el encharcamiento."
+},
+{
+    nombre: "Zinnia",
+    imagen: "imagenes/zinnia.jpg",
+    descripcion: "Planta ornamental conocida por sus flores coloridas y variadas.",
+    plantacion: "Coloca las semillas a poca profundidad y cúbrelas con una capa ligera de sustrato.",
+    sol: "Necesita abundante sol directo.",
+    riego: "Riego regular, evitando mojar demasiado las hojas.",
+    germinacion: "Entre 5 y 10 días.",
+    cuidados: "Utiliza sustrato con buen drenaje y proporciona suficiente luz solar."
+},
+
+    {
+    nombre: "Girasol",
+    imagen: "imagenes/girasol.jpg",
+    descripcion: "Planta ornamental reconocida por sus flores grandes y amarillas.",
+    plantacion: "Coloca una semilla a poca profundidad y cúbrela con sustrato.",
+    sol: "Necesita abundante sol directo.",
+    riego: "Riego regular, manteniendo el sustrato ligeramente húmedo.",
+    germinacion: "Entre 7 y 10 días.",
+    cuidados: "Trasplanta cuando la planta crezca, ya que necesita espacio para desarrollar sus raíces."
+},
+{
+    nombre: "Petunia",
+    imagen: "imagenes/petunia.jpg",
+    descripcion: "Planta ornamental que produce flores de distintos colores.",
+    plantacion: "Coloca las semillas sobre el sustrato sin cubrirlas, ya que necesitan luz para germinar.",
+    sol: "Necesita buena iluminación y varias horas de sol.",
+    riego: "Riego moderado, manteniendo el sustrato ligeramente húmedo.",
+    germinacion: "Entre 7 y 14 días.",
+    cuidados: "Evita el encharcamiento y proporciona suficiente iluminación."
+}
 ];
 
 
